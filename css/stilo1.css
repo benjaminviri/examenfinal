@@ -1,0 +1,58 @@
+.titulo{
+    color: rgb(143, 65, 65);
+    text-align: center;
+    padding: 5px;
+    margin: 5px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+nav{
+    height: 70px;
+    background-color: rgb(68, 68, 70);
+    margin: 5px;
+}
+.caja{
+    width: 100px;
+    height: 35px;
+    border: 3px;
+    border-style: outset;
+    border-radius: 10px;
+    background-color: rgb(241, 241, 241);
+    text-align: center;
+    padding: 3px;
+    margin: 10px;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+a:hover{
+    color: rgb(128, 94, 94);
+}
+img{
+    width: 730px;
+    height: 400px;
+}
+.subti{
+    color: rgb(143, 65, 65);
+    text-align: center;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    height: 20px;
+        height: 70px;
+    background-color: rgb(68, 68, 70);
+    margin: 5px;
+}
+.contenido{
+    background-color: rgb(27, 27, 72);
+    color: white;
+    padding: 3px;
+    margin: 4px;
+}
+.pag1{
+    display: flex;
+}
